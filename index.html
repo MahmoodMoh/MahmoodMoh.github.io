@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahmood Mohammadi - Edge AI & Embedded Systems Engineer</title>
-    <meta name="description" content="Portfolio of Mahmood Mohammadi, Edge AI & Embedded Systems Engineer specializing in on-prem ML, constrained hardware optimization, and industrial electronics.">
+    <title>Mahmood Mohammadi — Electronics Engineering Portfolio</title>
+    <meta name="description" content="Electronics engineering portfolio covering analog, digital, RF, instrumentation, embedded systems and hardware design.">
     
     <style>
         /* CSS Variables for consistent theming */
@@ -141,7 +141,7 @@
         /* Projects Section */
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
             gap: var(--spacing-lg);
             margin-bottom: var(--spacing-xl);
         }
@@ -232,6 +232,11 @@
                 text-align: center;
             }
         }
+        .project-category { color: var(--accent-color); font-size: .76rem; margin-bottom: .65rem; }
+        .project-status { color: #a4afbd; font-size: .8rem; margin-bottom: .8rem; }
+        .project-intro { color: #a4afbd; margin-bottom: 1.5rem; font-size: .95rem; }
+        .project-details { color: #a4afbd; }
+        .btn-details { text-transform: none; }
     </style>
 </head>
 <body>
@@ -239,10 +244,10 @@
     <header>
         <h1 class="name">Mahmood Mohammadi</h1>
         <div class="role mono-text">
-            Edge AI & Embedded Systems Engineer <br>
-            <span class="role-highlight">(Smart Automation • On-Prem ML • Industrial Electronics)</span>
+            Electronics Engineering | Hardware Design &amp; Development <br>
+            <span class="role-highlight">Analog · Digital · RF &amp; Microwave · Embedded · Instrumentation</span>
         </div>
-        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link">
+        <a href="https://github.com/MahmoodMoh" target="_blank" rel="noopener noreferrer" class="github-link">
             [ View GitHub ]
         </a>
     </header>
@@ -250,72 +255,144 @@
     <main>
         <!-- System Engineering Focus -->
         <section class="focus-section">
-            "I design and deploy local AI systems integrated with embedded hardware and automation infrastructure. My focus is on on-prem inference, constrained hardware optimization, and practical system integration without relying on external cloud services."
+            I am an electronics engineering student in Finland, interested in designing, simulating, prototyping and testing electronic systems. My portfolio spans analog and digital electronics, RF and microwave engineering, sensors, PCB design, embedded systems and signal processing, with a growing interest in power electronics.
         </section>
 
         <!-- Skills -->
         <section>
             <h2 class="section-title">Technical Inventory</h2>
             <div class="skills-container">
-                <span class="skill-tag">Embedded C / C++</span>
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">Docker</span>
-                <span class="skill-tag">MQTT</span>
-                <span class="skill-tag">LLM Deployment</span>
-                <span class="skill-tag">Quantization</span>
-                <span class="skill-tag">Edge Inference</span>
-                <span class="skill-tag">Linux (Debian)</span>
-                <span class="skill-tag">IoT Integration</span>
-                <span class="skill-tag">System Architecture</span>
+                <span class="skill-tag">KiCad</span>
+                <span class="skill-tag">LTspice</span>
+                <span class="skill-tag">Multisim</span>
+                <span class="skill-tag">MATLAB</span>
+                <span class="skill-tag">C / C++</span>
+                <span class="skill-tag">Analog circuits</span>
+                <span class="skill-tag">Digital logic</span>
+                <span class="skill-tag">RF measurements</span>
+                <span class="skill-tag">PCB design</span>
+                <span class="skill-tag">Sensor instrumentation</span>
+                <span class="skill-tag">Embedded systems</span>
+                <span class="skill-tag">SPI / I²C</span>
+                <span class="skill-tag">Signal processing</span>
             </div>
         </section>
 
         <!-- Selected Projects -->
         <section>
-            <h2 class="section-title">Selected Deployments</h2>
+            <h2 class="section-title">Engineering Projects</h2>
+            <p class="project-intro">Public repositories are accessible to visitors. Private project links require authorized GitHub access until the files are reviewed and published.</p>
             <div class="projects-grid">
-                
                 <article class="project-card">
+                    <p class="project-category mono-text">Analog / RF · Bachelor's thesis</p>
+                    <h3 class="project-title">Wideband Automatic Gain Control (AGC)</h3>
+                    <p class="project-details">Feedback-based variable-gain receiver subsystem, with circuit simulation and amplitude regulation.</p>
+                    <p class="project-status">Public repository</p>
+                    <a href="https://github.com/MahmoodMoh/Wideband-Automatic-Gain-Control-AGC-" class="btn-details" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">PCB / Hardware</p>
+                    <h3 class="project-title">Four-layer AGC PCB</h3>
+                    <p class="project-details">Multilayer PCB development for the AGC circuit, including schematic capture, component placement and routing.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/AGC-4Layer-PCB" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">RF / Microwave</p>
+                    <h3 class="project-title">Summer RF &amp; Microwave Laboratories</h3>
+                    <p class="project-details">Laboratory experiments in RF engineering and practical measurement. Individual experiments and results will be documented here.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/RF-Microwave-Labs" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Instrumentation / Analog</p>
+                    <h3 class="project-title">Pt100 Temperature Sensor</h3>
+                    <p class="project-details">Platinum RTD measurement, bridge signal conditioning, instrumentation amplification and weather-chamber calibration.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/PT100-Temperature-Sensor" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Instrumentation / Analog</p>
+                    <h3 class="project-title">NTC Temperature Sensor</h3>
+                    <p class="project-details">Thermistor-based temperature measurement; resistance–temperature characteristics and signal conditioning.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/NTC-Temperature-Sensor" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Instrumentation / Sensors</p>
+                    <h3 class="project-title">Strain Gauge Weighing System</h3>
+                    <p class="project-details">Wheatstone bridge, instrumentation amplification, load measurement and calibration.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/Strain-Gauge-Weighing-System" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Embedded / CPS</p>
+                    <h3 class="project-title">Smart Greenhouse — Cyber-Physical System</h3>
+                    <p class="project-details">Arduino Uno and ATmega328PB system with SPI communication, sensor acquisition, actuator control and low-power routines.</p>
+                    <p class="project-status">Public repository</p>
+                    <a href="https://github.com/MahmoodMoh/Cyber-Physical-System" class="btn-details" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Digital electronics</p>
+                    <h3 class="project-title">Discrete 2-bit Microcontroller (TTL Logic)</h3>
+                    <p class="project-details">Digital logic project covering ALU design, SRAM, instruction handling and timing logic.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/Discrete-2Bit-Microcontroller" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">C++ / Software</p>
+                    <h3 class="project-title">Vending Machine Application</h3>
+                    <p class="project-details">Console application demonstrating object-oriented programming, inventory management, purchases and sales tracking.</p>
+                    <p class="project-status">Public repository</p>
+                    <a href="https://github.com/MahmoodMoh/MicroController/tree/main/VendingMachine" class="btn-details" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">DSP / MATLAB</p>
+                    <h3 class="project-title">FFT &amp; Signal Processing</h3>
+                    <p class="project-details">Signal-analysis coursework and ongoing studies in spectral analysis, FFT and filtering.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/FFT-Signal-Processing" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Analog / Simulation</p>
+                    <h3 class="project-title">Analog Circuit Design Labs</h3>
+                    <p class="project-details">Ongoing transistor-level circuit studies, including current mirrors and differential pairs.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/Analog-Circuit-Design-Labs" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-category mono-text">Embedded / IoT</p>
                     <h3 class="project-title">Edge Automation Infrastructure</h3>
-                    <p class="project-details">
-                        ESP32-to-Cloud architecture using MQTT over TLS, Dockerized gateway services, and reliable data handling for secure IoT automation.
-                    </p>
-                    <a href="#" class="btn-details">Details</a>
+                    <p class="project-details">Project entry for ESP32 communication, MQTT and gateway infrastructure. Supporting documentation pending.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/Edge-Automation-Infrastructure" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
                 </article>
 
                 <article class="project-card">
-                    <h3 class="project-title">Discrete 2-Bit Microcontroller (TTL Logic)</h3>
-                    <p class="project-details">
-                        The work includes ALU design, SRAM implementation, opcode handling, timing logic, and full breadboard assembly.
-                    </p>
-                    <a href="#" class="btn-details">Details</a>
-                </article>
-
-                <article class="project-card">
-                    <h3 class="project-title">Smart Greenhouse – Master/Slave MCU System</h3>
-                    <p class="project-details">
-                        Embedded greenhouse control system built on a two‑node architecture: Master (Arduino Uno) and Slave (ATmega328PB). Implements SPI communication, sensor fusion with EMA filtering, actuator control, LCD interface, and low‑power operation with sleep modes.
-                    </p>
-                    <a href="#" class="btn-details">Details</a>
-                </article>
-
-                <article class="project-card">
+                    <p class="project-category mono-text">Edge computing / Software</p>
                     <h3 class="project-title">Local Multi-Model LLM Server</h3>
-                    <p class="project-details">
-                        Self-hosted LLM system with dynamic model selection (1B, Mistral 7B, Qwen 7B 4Q). Implements conversation branching, summarization storage, SQLite backend, and TTS response generation. Designed for CPU-based inference and limited hardware.
-                    </p>
-                    <a href="#" class="btn-details">Details</a>
+                    <p class="project-details">Project entry for self-hosted model inference and resource-constrained computing. Supporting documentation pending.</p>
+                    <p class="project-status">Private repository · Documentation pending</p>
+                    <a href="https://github.com/MahmoodMoh/Local-LLM-Server" class="btn-details" target="_blank" rel="noopener noreferrer">GitHub (private) &rarr;</a>
                 </article>
-
             </div>
         </section>
 
         <!-- Engineering Approach -->
         <section class="approach-section">
             <h2 class="section-title">Engineering Approach</h2>
-            <p class="approach-text">
-                "I prioritize system reliability, hardware constraints, and long-term maintainability. Instead of relying on managed cloud APIs, I focus on understanding model behavior, resource usage, and integration boundaries within embedded and automation environments."
-            </p>
+            <p class="approach-text">My engineering approach combines circuit theory, simulation, prototyping, measurement and documentation. I aim to communicate the design rationale and distinguish simulated behavior from experimentally verified results.</p>
         </section>
     </main>
 

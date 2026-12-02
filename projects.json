@@ -1,0 +1,409 @@
+[
+  {
+    "id": "agc",
+    "title": {
+      "en": "Wideband Automatic Gain Control (AGC)",
+      "fi": "Laajakaistainen automaattinen vahvistuksensäätö (AGC)"
+    },
+    "category": {
+      "en": "Analog / RF · Bachelor's thesis",
+      "fi": "Analogi / RF · Opinnäytetyö"
+    },
+    "description": {
+      "en": "Feedback-based variable-gain receiver subsystem, with circuit simulation and amplitude regulation.",
+      "fi": "Takaisinkytketty vastaanottimen säädettävän vahvistuksen osajärjestelmä, piirisimulointi ja amplitudinsäätö."
+    },
+    "overview": {
+      "en": "Design work includes gain-control architecture, detector feedback, circuit simulation and PCB implementation. The animated homepage waveform is illustrative rather than measured data.",
+      "fi": "Suunnittelu kattaa vahvistuksensäädön arkkitehtuurin, ilmaisimen takaisinkytkennän, piirisimuloinnin ja piirilevytoteutuksen. Etusivun aaltomuodot ovat havainnollistavia, eivät mittausdataa."
+    },
+    "fields": [
+      "Analog",
+      "RF",
+      "PCB"
+    ],
+    "tags": [
+      "AD8336",
+      "AD8310",
+      "LTspice"
+    ],
+    "visibility": "public",
+    "url": "https://github.com/MahmoodMoh/Wideband-Automatic-Gain-Control-AGC-",
+    "icon": "agc",
+    "image": ""
+  },
+  {
+    "id": "pcb",
+    "title": {
+      "en": "Four-layer AGC PCB",
+      "fi": "Nelikerroksinen AGC-piirilevy"
+    },
+    "category": {
+      "en": "PCB / Hardware",
+      "fi": "Piirilevy / Laitteisto"
+    },
+    "description": {
+      "en": "Multilayer PCB development for the AGC circuit, including schematic capture, component placement and routing.",
+      "fi": "AGC-piirin monikerroksinen piirilevysuunnittelu: kytkentäkaavio, komponenttien sijoittelu ja reititys."
+    },
+    "overview": {
+      "en": "Fabrication and assembly preparation includes Gerber, BOM and component-placement outputs. Hardware validation results should be documented separately.",
+      "fi": "Valmisteluun kuuluvat Gerber-tiedostot, komponenttiluettelo (BOM) ja komponenttien sijoittelutiedostot. Laitteiston validointitulokset dokumentoidaan erikseen."
+    },
+    "fields": [
+      "PCB",
+      "Analog",
+      "RF"
+    ],
+    "tags": [
+      "KiCad",
+      "4 layers",
+      "DFM"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/AGC-4Layer-PCB",
+    "icon": "pcb",
+    "image": ""
+  },
+  {
+    "id": "rf",
+    "title": {
+      "en": "Summer RF & Microwave Laboratories",
+      "fi": "Kesän RF- ja mikroaaltolaboratoriotyöt"
+    },
+    "category": {
+      "en": "RF / Microwave",
+      "fi": "RF / Mikroaallot"
+    },
+    "description": {
+      "en": "Laboratory experiments in RF engineering and practical measurement. Individual experiments and results will be documented here.",
+      "fi": "RF-tekniikan laboratoriokokeita ja käytännön mittauksia. Yksittäiset kokeet ja tulokset dokumentoidaan myöhemmin."
+    },
+    "overview": {
+      "en": "Individual experiment titles, equipment, procedures and measurement results will be added from the original summer lab records.",
+      "fi": "Kokeiden nimet, mittalaitteet, menetelmät ja mittaustulokset lisätään alkuperäisistä kesän laboratorioraporteista."
+    },
+    "fields": [
+      "RF"
+    ],
+    "tags": [
+      "RF",
+      "Lab measurements"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/RF-Microwave-Labs",
+    "icon": "rf",
+    "image": ""
+  },
+  {
+    "id": "pt100",
+    "title": {
+      "en": "Pt100 Temperature Sensor",
+      "fi": "Pt100-lämpötila-anturi"
+    },
+    "category": {
+      "en": "Instrumentation / Analog",
+      "fi": "Mittaustekniikka / Analogi"
+    },
+    "description": {
+      "en": "Platinum RTD measurement, bridge signal conditioning, instrumentation amplification and weather-chamber calibration.",
+      "fi": "Platinavastusanturin mittaus, mittaussillan signaalinkäsittely, instrumentointivahvistus ja kalibrointi olosuhdekaapissa."
+    },
+    "overview": {
+      "en": "Initial weather-chamber readings: −0.19 V at 5 °C, 1.70 V at 25 °C and 4.65 V at 55 °C. These measurements did not meet the ±50 mV target; offset and gain calibration are areas for improvement.",
+      "fi": "Alustavat olosuhdekaappimittaukset: −0,19 V lämpötilassa 5 °C, 1,70 V lämpötilassa 25 °C ja 4,65 V lämpötilassa 55 °C. Mittaukset eivät täyttäneet ±50 mV:n tavoitetta; offsetin ja vahvistuksen kalibrointia on parannettava."
+    },
+    "fields": [
+      "Sensors",
+      "Analog"
+    ],
+    "tags": [
+      "RTD",
+      "INA",
+      "Calibration"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/PT100-Temperature-Sensor",
+    "icon": "pt100",
+    "image": ""
+  },
+  {
+    "id": "ntc",
+    "title": {
+      "en": "NTC Temperature Sensor",
+      "fi": "NTC-lämpötila-anturi"
+    },
+    "category": {
+      "en": "Instrumentation / Analog",
+      "fi": "Mittaustekniikka / Analogi"
+    },
+    "description": {
+      "en": "Thermistor-based temperature measurement; resistance–temperature characteristics and signal conditioning.",
+      "fi": "Termistoriin perustuva lämpötilamittaus: resistanssin lämpötilariippuvuus ja signaalinkäsittely."
+    },
+    "overview": {
+      "en": "Study the thermistor response, divider sizing, linearization and voltage scaling. Physical test results have not been confirmed.",
+      "fi": "Tarkastelussa ovat termistorin vaste, jännitteenjaon mitoitus, linearisointi ja jännitealueen skaalaus. Fyysisiä mittaustuloksia ei ole vielä vahvistettu."
+    },
+    "fields": [
+      "Sensors",
+      "Analog"
+    ],
+    "tags": [
+      "Thermistor",
+      "Multisim"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/NTC-Temperature-Sensor",
+    "icon": "ntc",
+    "image": ""
+  },
+  {
+    "id": "strain",
+    "title": {
+      "en": "Strain Gauge Weighing System",
+      "fi": "Venymäliuskaan perustuva punnitusjärjestelmä"
+    },
+    "category": {
+      "en": "Instrumentation / Sensors",
+      "fi": "Mittaustekniikka / Anturit"
+    },
+    "description": {
+      "en": "Wheatstone bridge, instrumentation amplification, load measurement and calibration.",
+      "fi": "Wheatstonen silta, instrumentointivahvistus, kuormituksen mittaus ja kalibrointi."
+    },
+    "overview": {
+      "en": "Project scope includes bridge characterization, instrumentation amplification, data acquisition and voltage-to-weight calibration. The intended output is 0–5 V.",
+      "fi": "Projektiin kuuluvat mittaussillan karakterisointi, instrumentointivahvistus, tiedonkeruu ja jännitteen kalibrointi painoksi. Tavoiteltu lähtöjännite on 0–5 V."
+    },
+    "fields": [
+      "Sensors",
+      "Analog"
+    ],
+    "tags": [
+      "Wheatstone bridge",
+      "Load cell"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/Strain-Gauge-Weighing-System",
+    "icon": "strain",
+    "image": ""
+  },
+  {
+    "id": "greenhouse",
+    "title": {
+      "en": "Smart Greenhouse — Cyber-Physical System",
+      "fi": "Älykäs kasvihuone — kyberfyysinen järjestelmä"
+    },
+    "category": {
+      "en": "Embedded / CPS",
+      "fi": "Sulautetut / CPS"
+    },
+    "description": {
+      "en": "Arduino Uno and ATmega328PB system with SPI communication, sensor acquisition, actuator control and low-power routines.",
+      "fi": "Arduino Uno- ja ATmega328PB-järjestelmä, SPI-tiedonsiirto, anturidatan keruu, toimilaitteiden ohjaus ja virransäästötoiminnot."
+    },
+    "overview": {
+      "en": "Source documents temperature, humidity, soil and light acquisition; pump/fan thresholds with hysteresis; LCD interface; SPI packets; and sleep/wake routines. Complete hardware verification is not claimed.",
+      "fi": "Lähdekoodi sisältää lämpötilan, kosteuden, maaperän kosteuden ja valon mittauksen, pumpun ja puhaltimen hystereesiohjauksen, LCD-rajapinnan, SPI-paketit sekä lepo- ja herätystoiminnot. Täydellistä laitteistovalidointia ei ole vahvistettu."
+    },
+    "fields": [
+      "Embedded",
+      "Digital",
+      "Sensors"
+    ],
+    "tags": [
+      "AVR",
+      "SPI",
+      "I²C"
+    ],
+    "visibility": "public",
+    "url": "https://github.com/MahmoodMoh/Cyber-Physical-System",
+    "icon": "greenhouse",
+    "image": ""
+  },
+  {
+    "id": "ttl",
+    "title": {
+      "en": "Discrete 2-bit Microcontroller (TTL Logic)",
+      "fi": "Diskreetti 2-bittinen mikro-ohjain (TTL-logiikka)"
+    },
+    "category": {
+      "en": "Digital electronics",
+      "fi": "Digitaalielektroniikka"
+    },
+    "description": {
+      "en": "Digital logic project covering ALU design, SRAM, instruction handling and timing logic.",
+      "fi": "Digitaalilogiikan projekti: ALU-suunnittelu, SRAM, käskyjen käsittely ja ajoituslogiikka."
+    },
+    "overview": {
+      "en": "Previously listed in the portfolio as a breadboard-based design. Add original schematics and test evidence to document the implementation.",
+      "fi": "Projekti on esitelty koekytkentälevylle toteutettuna suunnitelmana. Alkuperäiset kytkentäkaaviot ja testitulokset täydentävät dokumentaatiota."
+    },
+    "fields": [
+      "Digital"
+    ],
+    "tags": [
+      "TTL",
+      "ALU",
+      "SRAM"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/Discrete-2Bit-Microcontroller",
+    "icon": "ttl",
+    "image": ""
+  },
+  {
+    "id": "vending",
+    "title": {
+      "en": "Vending Machine Application",
+      "fi": "Myyntiautomaattisovellus"
+    },
+    "category": {
+      "en": "C++ / Software",
+      "fi": "C++ / Ohjelmistot"
+    },
+    "description": {
+      "en": "Console application demonstrating object-oriented programming, inventory management, purchases and sales tracking.",
+      "fi": "Konsolisovellus, joka havainnollistaa olio-ohjelmointia, varastonhallintaa, ostoja ja myynnin seurantaa."
+    },
+    "overview": {
+      "en": "The repository contains a class hierarchy, virtual functions and standard-library containers. Transaction initialization and input validation are documented improvement areas; this is not a physical vending machine.",
+      "fi": "Tietovarasto sisältää luokkahierarkian, virtuaalifunktioita ja standardikirjaston säiliöitä. Tapahtumatietojen alustus ja syötteiden validointi ovat kehityskohteita. Kyseessä ei ole fyysinen myyntiautomaatti."
+    },
+    "fields": [
+      "Software"
+    ],
+    "tags": [
+      "C++",
+      "OOP",
+      "STL"
+    ],
+    "visibility": "public",
+    "url": "https://github.com/MahmoodMoh/MicroController/tree/main/VendingMachine",
+    "icon": "vending",
+    "image": ""
+  },
+  {
+    "id": "fft",
+    "title": {
+      "en": "FFT & Signal Processing",
+      "fi": "FFT ja signaalinkäsittely"
+    },
+    "category": {
+      "en": "DSP / MATLAB",
+      "fi": "DSP / MATLAB"
+    },
+    "description": {
+      "en": "Signal-analysis coursework and ongoing studies in spectral analysis, FFT and filtering.",
+      "fi": "Signaalianalyysin opintotöitä ja harjoituksia: spektrianalyysi, FFT ja suodatus."
+    },
+    "overview": {
+      "en": "Publish completed scripts and plots with explanations of sampling and spectral analysis methods.",
+      "fi": "Valmiit skriptit ja kuvaajat dokumentoidaan näytteenoton ja spektrianalyysin menetelmien yhteydessä."
+    },
+    "fields": [
+      "DSP"
+    ],
+    "tags": [
+      "MATLAB",
+      "FFT",
+      "DSP"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/FFT-Signal-Processing",
+    "icon": "fft",
+    "image": ""
+  },
+  {
+    "id": "analog",
+    "title": {
+      "en": "Analog Circuit Design Labs",
+      "fi": "Analogisten piirien suunnitteluharjoitukset"
+    },
+    "category": {
+      "en": "Analog / Simulation",
+      "fi": "Analogi / Simulointi"
+    },
+    "description": {
+      "en": "Ongoing transistor-level circuit studies, including current mirrors and differential pairs.",
+      "fi": "Transistoritason piiriharjoituksia, kuten virtapeilejä ja differentiaalipareja."
+    },
+    "overview": {
+      "en": "Document completed simulations, mathematical derivations and comparisons with expected behavior.",
+      "fi": "Valmiit simulaatiot, matemaattiset johdotukset ja vertailut odotettuun toimintaan dokumentoidaan."
+    },
+    "fields": [
+      "Analog"
+    ],
+    "tags": [
+      "MOSFET",
+      "SPICE"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/Analog-Circuit-Design-Labs",
+    "icon": "analog",
+    "image": ""
+  },
+  {
+    "id": "edge",
+    "title": {
+      "en": "Edge Automation Infrastructure",
+      "fi": "Reunalaskennan automaatioinfrastruktuuri"
+    },
+    "category": {
+      "en": "Embedded / IoT",
+      "fi": "Sulautetut / IoT"
+    },
+    "description": {
+      "en": "Project entry for ESP32 communication, MQTT and gateway infrastructure. Supporting documentation pending.",
+      "fi": "ESP32-tiedonsiirtoon, MQTT:hen ja yhdyskäytäväinfrastruktuuriin liittyvä projekti. Dokumentointi kesken."
+    },
+    "overview": {
+      "en": "Add original repository and implementation evidence before presenting verified deployment claims.",
+      "fi": "Alkuperäinen toteutus ja testiaineisto tarvitaan ennen käyttöönoton vahvistamista."
+    },
+    "fields": [
+      "Embedded",
+      "Software"
+    ],
+    "tags": [
+      "ESP32",
+      "MQTT"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/Edge-Automation-Infrastructure",
+    "icon": "edge",
+    "image": ""
+  },
+  {
+    "id": "llm",
+    "title": {
+      "en": "Local Multi-Model LLM Server",
+      "fi": "Paikallinen usean kielimallin palvelin"
+    },
+    "category": {
+      "en": "Edge computing / Software",
+      "fi": "Reunalaskenta / Ohjelmistot"
+    },
+    "description": {
+      "en": "Project entry for self-hosted model inference and resource-constrained computing. Supporting documentation pending.",
+      "fi": "Paikalliseen mallien suorittamiseen ja rajallisten laskentaresurssien käyttöön liittyvä projekti. Dokumentointi kesken."
+    },
+    "overview": {
+      "en": "Add source, configuration and reproducible test results to substantiate the implementation.",
+      "fi": "Toteutuksen tueksi lisätään lähdekoodi, konfiguraatio ja toistettavat testitulokset."
+    },
+    "fields": [
+      "Software"
+    ],
+    "tags": [
+      "Local inference",
+      "Systems"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/Local-LLM-Server",
+    "icon": "llm",
+    "image": ""
+  }
+]

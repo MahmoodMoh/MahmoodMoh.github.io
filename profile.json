@@ -1,0 +1,37 @@
+{
+  "name": "Mahmood Mohammadi",
+  "photo": "https://avatars.githubusercontent.com/u/203810072?v=4",
+  "github": "https://github.com/MahmoodMoh",
+  "linkedin": "https://www.linkedin.com/in/mahmoodmohammadi-b350532bb/",
+  "email": "mahmoodmohammadi050@gmail.com",
+  "cv": "",
+  "otherUrl": "",
+  "otherLabel": {
+    "en": "Other link",
+    "fi": "Muu linkki"
+  },
+  "role": {
+    "en": "Electronics engineering student",
+    "fi": "Elektroniikkatekniikan opiskelija"
+  },
+  "subtitle": {
+    "en": "Hardware design & development",
+    "fi": "Laitteistosuunnittelu ja -kehitys"
+  },
+  "lead": {
+    "en": "Designing, simulating, prototyping and testing electronic systems across analog, digital, RF, microwave, embedded hardware and precision instrumentation. Exploring power electronics.",
+    "fi": "Elektroniikkajärjestelmien suunnittelua, simulointia, prototypointia ja testausta: analogi- ja digitaalielektroniikka, RF- ja mikroaaltotekniikka, sulautetut järjestelmät sekä tarkkuusmittaukset. Kiinnostuksen kohteena myös tehoelektroniikka."
+  },
+  "about": {
+    "en": "I study electronics engineering at Metropolia University of Applied Sciences. My approach combines circuit theory, simulation, practical hardware development and experimental measurement.",
+    "fi": "Opiskelen elektroniikkatekniikkaa Metropolia Ammattikorkeakoulussa. Yhdistän työskentelyssäni piiriteorian, simuloinnin, käytännön laitteistokehityksen ja kokeelliset mittaukset."
+  },
+  "education": {
+    "en": "Metropolia University of Applied Sciences",
+    "fi": "Metropolia Ammattikorkeakoulu"
+  },
+  "educationDetails": {
+    "en": "Bachelor's studies · Electronics Engineering · Finland",
+    "fi": "Insinööriopinnot (AMK) · Elektroniikkatekniikka · Suomi"
+  }
+}

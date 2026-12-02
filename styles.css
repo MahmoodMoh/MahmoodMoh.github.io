@@ -8,3 +8,7 @@ body{background:radial-gradient(ellipse at 75% 0%,var(--halo),transparent 46rem)
 nav .navlinks .nav-social{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:8px;padding:5px 8px;color:var(--accent);white-space:nowrap}nav .navlinks .nav-social:hover{border-color:var(--accent);text-decoration:none;background:var(--selected)}.nav-social svg{width:15px;height:15px;flex:none}.social .cta:hover{border-color:var(--accent);text-decoration:none;background:var(--selected)}@media(max-width:600px){nav .navlinks .nav-social{padding:4px 7px}}
 /* External project artwork and optional photographs */
 .art{color:var(--accent);overflow:hidden}.art img{width:100%;height:100%;object-fit:cover}.art svg{width:88%;height:88%}a[hidden]{display:none!important}.project .kicker{overflow-wrap:anywhere}.project-copy .overview{margin-bottom:0}.project-empty{grid-column:1/-1;color:var(--muted)}
+
+/* Preserve the original ASCII portrait's tall composition and contrast. */
+#portrait[src$="ascii-portrait.svg"]{aspect-ratio:600/924;object-fit:contain;max-height:390px;background:transparent;border-radius:0}
+:root[data-theme=light] #portrait[src$="ascii-portrait.svg"]{filter:brightness(.55)}

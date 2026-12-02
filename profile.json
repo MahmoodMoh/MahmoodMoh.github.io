@@ -11,7 +11,7 @@
     "fi": "Muu linkki"
   },
   "role": {
-    "en": "Electronics engineering student",
+    "en": "Electronics & Electrical engineering student",
     "fi": "Elektroniikkatekniikan opiskelija"
   },
   "subtitle": {
@@ -23,7 +23,7 @@
     "fi": "Elektroniikkajärjestelmien suunnittelua, simulointia, prototypointia ja testausta: analogi- ja digitaalielektroniikka, RF- ja mikroaaltotekniikka, sulautetut järjestelmät sekä tarkkuusmittaukset. Kiinnostuksen kohteena myös tehoelektroniikka."
   },
   "about": {
-    "en": "I study electronics engineering at Metropolia University of Applied Sciences. My approach combines circuit theory, simulation, practical hardware development and experimental measurement.",
+    "en": "I study Electrical & Electronics engineering at Metropolia University of Applied Sciences. My approach combines circuit theory, simulation, practical hardware development and experimental measurement.",
     "fi": "Opiskelen elektroniikkatekniikkaa Metropolia Ammattikorkeakoulussa. Yhdistän työskentelyssäni piiriteorian, simuloinnin, käytännön laitteistokehityksen ja kokeelliset mittaukset."
   },
   "education": {

@@ -1,0 +1,6 @@
+---
+layout: null
+---
+[
+{% assign first_image = true %}{% for file in site.static_files %}{% assign ext = file.extname | downcase %}{% if file.path contains '/assets/gallery/' %}{% if ext == '.png' or ext == '.jpg' or ext == '.jpeg' or ext == '.webp' or ext == '.gif' or ext == '.avif' or ext == '.svg' %}{% unless first_image %},{% endunless %}{{ file.path | jsonify }}{% assign first_image = false %}{% endif %}{% endif %}{% endfor %}
+]

@@ -66,6 +66,42 @@
     "image": ""
   },
   {
+    "id": "ruralshare",
+    "title": {
+      "en": "RuralShare — Sustainable Community Mobility",
+      "fi": "RuralShare — Kestävä yhteisöllinen liikkuminen"
+    },
+    "category": {
+      "en": "Full-stack software · Innovation project",
+      "fi": "Full stack -ohjelmistokehitys · Innovaatioprojekti"
+    },
+    "description": {
+      "en": "A deployed beta platform for rural accessibility, combining community ride-sharing, grocery and parcel delivery offers, public transport search and journey planning.",
+      "fi": "Maaseudun saavutettavuutta parantava julkaistu beta-alusta, joka yhdistää kimppakyydit, ruoka- ja paketinkuljetustarjoukset, joukkoliikenteen haun ja reittisuunnittelun."
+    },
+    "overview": {
+      "en": "Developed during a Metropolia innovation project. The Next.js, React and TypeScript frontend connects to Supabase Auth and PostgreSQL for accounts, service offers, booking requests and coordinator assistance. Digitransit and Google APIs support location search, transport itineraries, journey maps and driving estimates; Uber is accessed through external booking links. The responsive multilingual interface is hosted on Vercel with GitHub-based version control. The beta is intended for controlled testing; mobile installation, end-to-end booking and security validation remain in progress. Source code is private.",
+      "fi": "Toteutettu Metropolian innovaatioprojektissa. Next.js-, React- ja TypeScript-käyttöliittymä hyödyntää Supabase Authia ja PostgreSQL-tietokantaa käyttäjätileille, palvelutarjouksille, varauspyynnöille ja koordinaattorin avustuspyynnöille. Digitransitin ja Googlen rajapinnat tukevat paikkahakua, joukkoliikennereittejä, reittikarttoja ja ajoarvioita. Uberiin siirrytään ulkoisen varauslinkin kautta. Responsiivinen, monikielinen käyttöliittymä on julkaistu Vercelissä ja versionhallinta toteutettu GitHubissa. Beta on tarkoitettu rajattuun testaukseen; mobiiliasennuksen, varausketjun ja tietoturvan varmistaminen on kesken. Lähdekoodi on yksityinen."
+    },
+    "fields": [
+      "Software"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "REST APIs",
+      "Vercel"
+    ],
+    "visibility": "private",
+    "url": "https://github.com/MahmoodMoh/ruralshare",
+    "demoUrl": "https://ruralshare-mahmood-mohammadi.vercel.app/",
+    "icon": "ruralshare",
+    "image": ""
+  },
+  {
     "id": "rf",
     "title": {
       "en": "Summer RF & Microwave Laboratories",

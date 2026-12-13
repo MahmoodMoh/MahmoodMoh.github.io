@@ -14,8 +14,8 @@
       "fi": "Takaisinkytketty vastaanottimen säädettävän vahvistuksen osajärjestelmä, piirisimulointi ja amplitudinsäätö."
     },
     "overview": {
-      "en": "Design work includes gain-control architecture, detector feedback, circuit simulation and PCB implementation. The animated homepage waveform is illustrative rather than measured data.",
-      "fi": "Suunnittelu kattaa vahvistuksensäädön arkkitehtuurin, ilmaisimen takaisinkytkennän, piirisimuloinnin ja piirilevytoteutuksen. Etusivun aaltomuodot ovat havainnollistavia, eivät mittausdataa."
+      "en": "The AD8310 detector senses the receiver’s output level. The feedback loop compares that level with an adjustable reference and changes the gain of the AD8336. The project covers LTspice simulation and four-layer PCB design. The waveforms shown here are illustrative.",
+      "fi": "AD8310-ilmaisin mittaa vastaanottimen lähtötasoa. Takaisinkytkentä vertaa tasoa säädettävään vertailujännitteeseen ja säätää AD8336:n vahvistusta. Projektiin kuuluvat LTspice-simulointi ja nelikerroksisen piirilevyn suunnittelu. Näytetyt aaltomuodot ovat havainnollistavia."
     },
     "fields": [
       "Analog",
@@ -80,7 +80,7 @@
       "fi": "Maaseudun saavutettavuutta parantava julkaistu beta-alusta, joka yhdistää kimppakyydit, ruoka- ja paketinkuljetustarjoukset, joukkoliikenteen haun ja reittisuunnittelun."
     },
     "overview": {
-      "en": "Developed during a Metropolia innovation project. The Next.js, React and TypeScript frontend connects to Supabase Auth and PostgreSQL for accounts, service offers, booking requests and coordinator assistance. Digitransit and Google APIs support location search, transport itineraries, journey maps and driving estimates; Uber is accessed through external booking links. The responsive multilingual interface is hosted on Vercel with GitHub-based version control. The beta is intended for controlled testing; mobile installation, end-to-end booking and security validation remain in progress. Source code is private.",
+      "en": "Developed during a Metropolia innovation project. The Next.js, React and TypeScript frontend connects to Supabase Auth and PostgreSQL for accounts, service offers, booking requests and coordinator assistance. Digitransit and Google APIs support location search, transport itineraries, journey maps and driving estimates. Uber is accessed through external booking links. The responsive multilingual interface is hosted on Vercel with GitHub-based version control. The beta is intended for controlled testing. Mobile installation, end-to-end booking and security validation remain in progress. Source code is private.",
       "fi": "Toteutettu Metropolian innovaatioprojektissa. Next.js-, React- ja TypeScript-käyttöliittymä hyödyntää Supabase Authia ja PostgreSQL-tietokantaa käyttäjätileille, palvelutarjouksille, varauspyynnöille ja koordinaattorin avustuspyynnöille. Digitransitin ja Googlen rajapinnat tukevat paikkahakua, joukkoliikennereittejä, reittikarttoja ja ajoarvioita. Uberiin siirrytään ulkoisen varauslinkin kautta. Responsiivinen, monikielinen käyttöliittymä on julkaistu Vercelissä ja versionhallinta toteutettu GitHubissa. Beta on tarkoitettu rajattuun testaukseen; mobiiliasennuksen, varausketjun ja tietoturvan varmistaminen on kesken. Lähdekoodi on yksityinen."
     },
     "fields": [
@@ -146,8 +146,8 @@
       "fi": "Platinavastusanturin mittaus, mittaussillan signaalinkäsittely, instrumentointivahvistus ja kalibrointi olosuhdekaapissa."
     },
     "overview": {
-      "en": "Initial weather-chamber readings: −0.19 V at 5 °C, 1.70 V at 25 °C and 4.65 V at 55 °C. These measurements did not meet the ±50 mV target; offset and gain calibration are areas for improvement.",
-      "fi": "Alustavat olosuhdekaappimittaukset: −0,19 V lämpötilassa 5 °C, 1,70 V lämpötilassa 25 °C ja 4,65 V lämpötilassa 55 °C. Mittaukset eivät täyttäneet ±50 mV:n tavoitetta; offsetin ja vahvistuksen kalibrointia on parannettava."
+      "en": "The target was 0–5 V over 5–55 °C. In the first chamber test I measured −0.19 V at 5 °C, 1.70 V at 25 °C and 4.65 V at 55 °C. All three readings fell outside the ±50 mV tolerance. The next step is to adjust the offset and gain.",
+      "fi": "Tavoite oli 0–5 V lämpötila-alueella 5–55 °C. Ensimmäisessä olosuhdekaappikokeessa mittasin −0,19 V lämpötilassa 5 °C, 1,70 V lämpötilassa 25 °C ja 4,65 V lämpötilassa 55 °C. Kaikki kolme tulosta poikkesivat tavoitearvosta yli 50 mV. Seuraava vaihe on nollatason ja vahvistuksen säätö."
     },
     "fields": [
       "Sensors",
@@ -174,12 +174,12 @@
       "fi": "Mittaustekniikka / Analogi"
     },
     "description": {
-      "en": "Thermistor-based temperature measurement; resistance–temperature characteristics and signal conditioning.",
+      "en": "Temperature measurement with an NTC thermistor, including its resistance curve and signal conditioning.",
       "fi": "Termistoriin perustuva lämpötilamittaus: resistanssin lämpötilariippuvuus ja signaalinkäsittely."
     },
     "overview": {
-      "en": "Study the thermistor response, divider sizing, linearization and voltage scaling. Physical test results have not been confirmed.",
-      "fi": "Tarkastelussa ovat termistorin vaste, jännitteenjaon mitoitus, linearisointi ja jännitealueen skaalaus. Fyysisiä mittaustuloksia ei ole vielä vahvistettu."
+      "en": "The Multisim study covers thermistor response, divider sizing and linearization for a 0–5 V output and a 4–20 mA current loop. Hardware measurements are pending.",
+      "fi": "Multisim-simulaatiossa tutkin termistorin vastetta, jännitteenjaon mitoitusta ja linearisointia. Tavoitteena ovat 0–5 V:n jännitelähtö ja 4–20 mA:n virtaviesti. Laitteistomittaukset ovat vielä kesken."
     },
     "fields": [
       "Sensors",
@@ -240,7 +240,7 @@
       "fi": "Arduino Uno- ja ATmega328PB-järjestelmä, SPI-tiedonsiirto, anturidatan keruu, toimilaitteiden ohjaus ja virransäästötoiminnot."
     },
     "overview": {
-      "en": "Source documents temperature, humidity, soil and light acquisition; pump/fan thresholds with hysteresis; LCD interface; SPI packets; and sleep/wake routines. Complete hardware verification is not claimed.",
+      "en": "Source documents temperature, humidity, soil and light acquisition, pump/fan thresholds with hysteresis, LCD interface, SPI packets and sleep/wake routines. Complete hardware verification is not claimed.",
       "fi": "Lähdekoodi sisältää lämpötilan, kosteuden, maaperän kosteuden ja valon mittauksen, pumpun ja puhaltimen hystereesiohjauksen, LCD-rajapinnan, SPI-paketit sekä lepo- ja herätystoiminnot. Täydellistä laitteistovalidointia ei ole vahvistettu."
     },
     "fields": [
@@ -273,8 +273,8 @@
       "fi": "Digitaalilogiikan projekti: ALU-suunnittelu, SRAM, käskyjen käsittely ja ajoituslogiikka."
     },
     "overview": {
-      "en": "Previously listed in the portfolio as a breadboard-based design. Add original schematics and test evidence to document the implementation.",
-      "fi": "Projekti on esitelty koekytkentälevylle toteutettuna suunnitelmana. Alkuperäiset kytkentäkaaviot ja testitulokset täydentävät dokumentaatiota."
+      "en": "The breadboard design uses TTL logic for the arithmetic unit, SRAM interface, instruction handling and timing. Schematics and test results are still pending.",
+      "fi": "Koekytkentälevyn suunnitelmassa TTL-logiikka ohjaa laskentayksikköä, SRAM-muistia, käskyjen käsittelyä ja ajoitusta. Kytkentäkaaviot ja testitulokset julkaistaan myöhemmin."
     },
     "fields": [
       "Digital"
@@ -304,7 +304,7 @@
       "fi": "Konsolisovellus, joka havainnollistaa olio-ohjelmointia, varastonhallintaa, ostoja ja myynnin seurantaa."
     },
     "overview": {
-      "en": "The repository contains a class hierarchy, virtual functions and standard-library containers. Transaction initialization and input validation are documented improvement areas; this is not a physical vending machine.",
+      "en": "The repository contains a class hierarchy, virtual functions and standard-library containers. Transaction initialization and input validation are documented improvement areas for the console application.",
       "fi": "Tietovarasto sisältää luokkahierarkian, virtuaalifunktioita ja standardikirjaston säiliöitä. Tapahtumatietojen alustus ja syötteiden validointi ovat kehityskohteita. Kyseessä ei ole fyysinen myyntiautomaatti."
     },
     "fields": [
@@ -335,8 +335,8 @@
       "fi": "Signaalianalyysin opintotöitä ja harjoituksia: spektrianalyysi, FFT ja suodatus."
     },
     "overview": {
-      "en": "Publish completed scripts and plots with explanations of sampling and spectral analysis methods.",
-      "fi": "Valmiit skriptit ja kuvaajat dokumentoidaan näytteenoton ja spektrianalyysin menetelmien yhteydessä."
+      "en": "The exercises use MATLAB to examine how sampling and filtering affect an FFT spectrum. The scripts and plots are still being documented.",
+      "fi": "Harjoituksissa tutkin MATLABilla näytteenoton ja suodatuksen vaikutusta FFT-spektriin. Skriptien ja kuvaajien dokumentointi on kesken."
     },
     "fields": [
       "DSP"
@@ -366,8 +366,8 @@
       "fi": "Transistoritason piiriharjoituksia, kuten virtapeilejä ja differentiaalipareja."
     },
     "overview": {
-      "en": "Document completed simulations, mathematical derivations and comparisons with expected behavior.",
-      "fi": "Valmiit simulaatiot, matemaattiset johdotukset ja vertailut odotettuun toimintaan dokumentoidaan."
+      "en": "These exercises compare circuit calculations with SPICE simulations of MOSFET current mirrors and differential pairs. The derivations and plots are still being documented.",
+      "fi": "Harjoituksissa vertaan MOSFET-virtapeilien ja differentiaaliparien laskennallisia tuloksia SPICE-simulaatioihin. Laskujen ja kuvaajien dokumentointi on kesken."
     },
     "fields": [
       "Analog"
@@ -396,8 +396,8 @@
       "fi": "ESP32-tiedonsiirtoon, MQTT:hen ja yhdyskäytäväinfrastruktuuriin liittyvä projekti. Dokumentointi kesken."
     },
     "overview": {
-      "en": "Add original repository and implementation evidence before presenting verified deployment claims.",
-      "fi": "Alkuperäinen toteutus ja testiaineisto tarvitaan ennen käyttöönoton vahvistamista."
+      "en": "The project explores how an ESP32 exchanges messages through MQTT and a gateway. Deployment and test results are pending.",
+      "fi": "Projektissa tutkin ESP32:n viestintää MQTT-protokollan ja yhdyskäytävän kautta. Käyttöönoton ja testauksen tuloksia ei ole vielä julkaistu."
     },
     "fields": [
       "Embedded",
@@ -427,8 +427,8 @@
       "fi": "Paikalliseen mallien suorittamiseen ja rajallisten laskentaresurssien käyttöön liittyvä projekti. Dokumentointi kesken."
     },
     "overview": {
-      "en": "Add source, configuration and reproducible test results to substantiate the implementation.",
-      "fi": "Toteutuksen tueksi lisätään lähdekoodi, konfiguraatio ja toistettavat testitulokset."
+      "en": "The project explores running multiple language models locally with limited computing resources. Configuration details and reproducible test results are pending.",
+      "fi": "Projektissa tutkin useiden kielimallien suorittamista paikallisesti rajallisilla laskentaresursseilla. Asetukset ja toistettavat testitulokset dokumentoidaan myöhemmin."
     },
     "fields": [
       "Software"

@@ -698,7 +698,7 @@ function followHash(){
   closeModal();showPage('detail',key.slice(8));
  }else{
   closeModal();
-  if(['home','top','projects'].includes(key))document.getElementById(key)?.scrollIntoView();
+  if(['home','top','projects','contact-details'].includes(key))document.getElementById(key)?.scrollIntoView();
  }
 }
 window.addEventListener('hashchange',followHash);

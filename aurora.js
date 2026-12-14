@@ -272,12 +272,26 @@ function aboutPage(){
  <div class="education"><strong>${esc(word(portfolio.education))}</strong><small>${esc(word(portfolio.educationDetails))}</small></div>
  <div class="actions">${btn('detail:agc',tr('Explore my thesis','Tutustu opinnäytetyöhöni'),'primary')}${moreLinks()}${btn('contact',tr('Contact','Yhteys'),'text-link')}${ext(portfolio.cv,translated('Download CV'),'text-link')}</div>`;
 }
+function contactLinks(){
+ const email=esc(portfolio.email||'');
+ const phone=String(portfolio.phone||'');
+ const dial=phone.replace(/[^+\d]/g,'');
+ return `<div class="contact-methods">
+ ${email?`<a class="contact-method" href="mailto:${email}"><small>${tr('Email','Sähköposti')}</small><strong>${email}</strong></a>`:''}
+ ${/^\+?[0-9]{7,15}$/.test(dial)?`<a class="contact-method" href="tel:${esc(dial)}"><small>${tr('Phone','Puhelin')}</small><strong>${esc(phone)}</strong></a>`:''}
+ </div><div class="actions">${ext(portfolio.linkedin,'LinkedIn','contact')}${ext(portfolio.github,repoIcon('git')+'GitHub','contact')}${ext(portfolio.cv,translated('Download CV'),'contact')}${ext(portfolio.otherUrl,esc(word(portfolio.otherLabel)),'text-link')}</div>`;
+}
 function contactPage(){
  const email=esc(portfolio.email||'');
  return `<div class="meta">${esc(portfolio.name)}</div><h2 id="modal-heading">${tr('Get in touch','Ota yhteyttä')}</h2>
- ${email?`<div class="email"><a href="mailto:${email}">${email}</a>${btn('copy',icon('copy'),'sq',tr('Copy email','Kopioi sähköpostiosoite'))}</div>`:''}
- <div class="actions">${ext(portfolio.linkedin,'LinkedIn','contact')}${ext(portfolio.github,repoIcon('git')+'GitHub','contact')}${ext(portfolio.cv,translated('Download CV'),'contact')}${ext(portfolio.otherUrl,esc(word(portfolio.otherLabel)),'text-link')}</div>`;
+ ${contactLinks()}${email?btn('copy',icon('copy')+tr('Copy email','Kopioi sähköpostiosoite'),'text-link'):''}`;
 }
+function contactSection(){
+ return `<section class="portfolio-contact wrap" id="contact-details" aria-labelledby="contact-title">
+ <h2 id="contact-title">${tr('Contact','Yhteystiedot')}</h2>
+ ${contactLinks()}</section>`;
+}
+
 function domainPage(){
  return `<h2 id="modal-heading">${tr('Engineering domains','Osaamisalueet')}</h2>`+domains.map(([name,desc,key])=>{
   const label=`<span><b>${translated(name)}</b><small>${translated(desc)}</small></span>`;
@@ -431,7 +445,7 @@ function studio(){
  ${allChoices('repos',studioFilter)}
  <label class="studio-search">${icon('search')}<input type="search" autocomplete="off" id="project-query" value="${esc(studioSearch)}" placeholder="${tr('Search projects','Hae projekteja')}" aria-label="${tr('Search projects','Hae projekteja')}"></label></div>
  <div class="studio-list" id="studio-list" aria-live="polite">${studioList()}</div>
- </section></main>`;
+ </section>${contactSection()}</main>`;
 }
 function renderCollection(section,value){
  const isModal=section==='visibility';
@@ -552,6 +566,7 @@ function drawPanel(keep=false){
  const active=panel.contains(document.activeElement)?document.activeElement.dataset.action:null;
  panel.className='modal-'+kind;
  panel.innerHTML=`<div class="inside"><div class="toolrow">${stack.length>1?btn('back',icon('prev')+tr('Back','Takaisin'),'back'):''}${btn('close',icon('close'),'sq dismiss',tr('Close','Sulje'))}</div>${isPhoto?lightbox():page(kind,entry.arg)}</div>`;
+ mountAsciiPortraits(panel);
  if(!panel.open){panel.showModal();document.body.classList.add('overlay')}
  const focus=keep&&active?panel.querySelector(`[data-action="${active}"]`):entry.focus?panel.querySelector(`[data-action="${entry.focus}"]`):null;
  (focus||panel.querySelector('.dismiss')).focus({preventScroll:true});
@@ -652,7 +667,7 @@ document.addEventListener('click',async e=>{
  case 'domain-clear':domainFilter='';drawPanel();break;
  case 'copy':
   try{await navigator.clipboard.writeText(portfolio.email);button.textContent=tr('Copied','Kopioitu');button.classList.add('copied')}
-  catch{const range=document.createRange();range.selectNodeContents(panel.querySelector('.email a'));window.getSelection().removeAllRanges();window.getSelection().addRange(range)}
+  catch{const range=document.createRange();range.selectNodeContents(panel.querySelector('.contact-method[href^="mailto:"]'));window.getSelection().removeAllRanges();window.getSelection().addRange(range)}
   break;
  case 'filter':stack[stack.length-1]={kind:'gallery',arg};drawPanel(true);break;
  case 'projects':domainFilter='';showPage(action,arg,index);break;
@@ -671,6 +686,7 @@ function render(){
  document.title=portfolio.name+' · '+design.name;
  applyTheme();
  app.innerHTML=`<div id="top">${header()}${studio()}${footer()}</div>`;
+ mountAsciiPortraits(app);
  mountSignalLab();
 }
 function followHash(){
@@ -689,7 +705,7 @@ window.addEventListener('hashchange',followHash);
 async function boot(){
  try{
   const [profile,projects,labels,paths]=await Promise.all([
-   readJson('profile.json?v=aurora-nexus'),readJson('projects.json'),readJson('translations.json').catch(()=>({})),galleryFiles()
+   readJson('profile.json?v=contact-ascii-1'),readJson('projects.json'),readJson('translations.json').catch(()=>({})),galleryFiles()
   ]);
   if(!profile.name||!Array.isArray(projects))throw Error('Missing profile or projects');
   const ids=new Set();

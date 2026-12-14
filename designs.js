@@ -24,5 +24,5 @@ function designHero(){
  const identity=`<div class="identity">${face}${tag}</div>`;
  const stage=content=>`<section class="study-hero"><div class="study-inner wrap">${content}</div></section>`;
  const artwork=design.id==='nexus'?`<div class="board-art" aria-hidden="true"><img src="${boardImage()}" alt="" width="1536" height="1024" fetchpriority="high"></div>`:'';
- return stage(`<div class="study-copy">${identity}${name}${description}</div>${artwork}`);
+ return stage(`<div class="study-copy">${identity}${name}${description}<a href="#contact-details" class="hero-contact">${tr('Contact','Yhteystiedot')}</a></div>${artwork}`);
 }

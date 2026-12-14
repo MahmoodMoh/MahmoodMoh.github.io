@@ -51,5 +51,7 @@
     "en": "I am interested in pursuing a career in electronics engineering, particularly in analog and RF hardware design.",
     "fi": "Haluan työskennellä elektroniikkatekniikan parissa, erityisesti analogia- ja RF-laitteistojen suunnittelussa."
   },
-  "phone": "+358 45 312 2134"
+  "phone": "+358 45 312 2134",
+  "auroraAsciiPhoto": "assets/portraits/aurora-selected-ascii.avif",
+  "nexusAsciiPhoto": "assets/portraits/nexus-selected-ascii.avif"
 }

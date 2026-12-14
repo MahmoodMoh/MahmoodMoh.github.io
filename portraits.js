@@ -6,6 +6,9 @@ function framedPortrait(slot,name){
  const id='picture-'+slot+'-';
  const portraitStyle=design.portrait;
  const natural=portraitStyle==='natural',signal=portraitStyle==='signal';
+ const selected=safeUrl(design.id==='nexus'?portfolio.nexusAsciiPhoto:portfolio.auroraAsciiPhoto);
+ if(selected)return `<span class="face-frame ${signal?'ascii-face':'natural'} selected-ascii"><img class="selected-ascii-image" width="256" height="256" src="${esc(selected)}" alt="${name}" fetchpriority="high"></span>`;
+
  if(signal)return `<span class="face-frame ascii-face"><img class="ascii-fallback" src="assets/ascii-portrait.svg" alt="${name}"><canvas class="ascii-render" width="660" height="660" role="img" aria-label="${name}" hidden></canvas></span>`;
  if(natural)return `<span class="face-frame natural"><img width="864" height="1536" src="${esc(portfolio.photo)}" alt="${name}" fetchpriority="high"></span>`;
 

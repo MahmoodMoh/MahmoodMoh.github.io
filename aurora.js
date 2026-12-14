@@ -705,7 +705,7 @@ window.addEventListener('hashchange',followHash);
 async function boot(){
  try{
   const [profile,projects,labels,paths]=await Promise.all([
-   readJson('profile.json?v=contact-ascii-1'),readJson('projects.json'),readJson('translations.json').catch(()=>({})),galleryFiles()
+   readJson('profile.json?v=selected-ascii-2'),readJson('projects.json'),readJson('translations.json').catch(()=>({})),galleryFiles()
   ]);
   if(!profile.name||!Array.isArray(projects))throw Error('Missing profile or projects');
   const ids=new Set();

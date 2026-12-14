@@ -11,3 +11,7 @@
 .face-frame.ascii-face{border-radius:50%;overflow:hidden;background:#07121b;box-shadow:0 0 0 1px var(--accent),0 0 24px color-mix(in srgb,var(--accent) 25%,transparent)}
 .ascii-face .ascii-render,.ascii-face .ascii-fallback{width:100%;height:100%;object-fit:contain;display:block}
 .ascii-face [hidden]{display:none!important}
+
+/* Selected ASCII portraits: preserve the original artwork within the theme's existing circular frame. */
+.face-frame.selected-ascii .selected-ascii-image{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:none;border-radius:50%}
+.face-frame.selected-ascii:after{content:none!important}

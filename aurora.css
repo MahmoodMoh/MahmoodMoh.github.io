@@ -466,3 +466,12 @@ body.studio:not([data-theme="aurora"]) #top{background:var(--bg)}
 .studio[data-theme="light"] .orbit{border-color:#69408b66}
 .studio[data-theme="light"] .hero-type .focus-line{max-width:22em}
 .studio[data-theme="light"] .viewarea{background:#e8e4ef}
+
+/* A permanent contact area, accessible without opening a dialog. */
+.portfolio-contact{margin-block:clamp(35px,5vw,75px);padding:clamp(18px,3vw,34px);border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);scroll-margin-top:24px}
+.contact-methods{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.contact-method{display:flex;flex-direction:column;gap:4px;padding:12px 16px;flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:var(--radius);overflow-wrap:anywhere}
+.contact-method:hover{border-color:var(--accent);color:var(--accent)}
+.contact-method strong{font-weight:600}
+.portfolio-contact .actions{flex-wrap:wrap}
+.study-copy .hero-contact{display:inline-flex;align-items:center;width:max-content;margin-top:12px;color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:4px}

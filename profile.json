@@ -19,12 +19,12 @@
     "fi": "Analogiasuunnittelu · RF-vastaanottimet · Mittaustekniikka"
   },
   "lead": {
-    "en": "That question became my bachelor’s thesis on automatic gain control. I used LTspice to model the feedback loop and KiCad to design a four-layer circuit board.",
-    "fi": "Kysymyksestä syntyi opinnäytetyöni automaattisesta vahvistuksensäädöstä. Mallinsin takaisinkytkentää LTspicessä ja suunnittelin nelikerroksisen piirilevyn KiCadissa."
+    "en": "Throughout my studies, I have worked on projects involving circuit design, PCB development, microcontrollers, sensor interfaces, signal processing, power conversion and RF measurements. These projects have given me experience in theoretical analysis, simulation, hardware implementation and laboratory testing.",
+    "fi": "Opintojeni aikana olen työskennellyt projektien parissa, jotka liittyvät piirisuunnitteluun, piirilevyjen kehittämiseen, mikro-ohjaimiin, anturien liitäntäpiireihin, signaalinkäsittelyyn, tehonmuunnokseen ja RF-mittauksiin. Näissä projekteissa olen saanut kokemusta teoreettisesta analyysistä, simuloinnista, laitteistototeutuksesta ja laboratoriotestauksesta."
   },
   "about": {
-    "en": "During my summer placement at Metropolia, I sent a radio signal from one antenna to the other, about eight metres away. Watching the received signal, I began to wonder how a receiver could keep its output level steady as the incoming signal changed.",
-    "fi": "Kesäharjoittelussani Metropoliassa lähetin radiosignaalin antennista toiseen noin kahdeksan metrin päähän. Vastaanotettua signaalia seuratessani aloin pohtia, miten vastaanottimen lähtötaso voisi pysyä vakaana tulosignaalin voimakkuuden vaihdellessa."
+    "en": "I am an electronics engineering student at Metropolia University of Applied Sciences in Finland, with interests in analog and digital electronics, RF systems, power electronics, embedded systems and instrumentation.",
+    "fi": "Opiskelen elektroniikkatekniikkaa Metropolia Ammattikorkeakoulussa Suomessa. Olen kiinnostunut analogisesta ja digitaalisesta elektroniikasta, RF-järjestelmistä, tehoelektroniikasta, sulautetuista järjestelmistä ja mittaustekniikasta."
   },
   "education": {
     "en": "Metropolia University of Applied Sciences",
@@ -39,12 +39,16 @@
     "fi": "Suunnittelen piirejä, jotka pitävät vastaanottimen lähtötason vakaana ja muuntavat pienet lämpötilan tai venymän muutokset mitattaviksi jännitteiksi."
   },
   "story": {
-    "en": "It started with two handmade antennas.",
-    "fi": "Kaikki alkoi kahdesta itse tehdystä antennista."
+    "en": "About me",
+    "fi": "Tietoa minusta"
   },
   "bench": {
-    "en": "I also design circuits for strain gauges and temperature sensors. For my Pt100 project, I tested the circuit in a climate chamber from 5 to 55 °C and compared the measured voltages with my 0–5 V design target.",
-    "fi": "Suunnittelen myös mittauskytkentöjä venymäliuskoille ja lämpötila-antureille. Pt100-projektissani testasin kytkentää olosuhdekaapissa 5–55 °C:n lämpötila-alueella ja vertasin mittaamiani jännitteitä tavoiteltuun 0–5 V:n lähtöalueeseen."
+    "en": "My current bachelor's thesis focuses on the design of a wideband automatic gain control (AGC) circuit for receiver applications. Alongside my thesis, I continue to develop my practical skills in electronics through independent projects and circuit design exercises.",
+    "fi": "Nykyinen opinnäytetyöni keskittyy laajakaistaisen automaattisen vahvistuksensäätöpiirin (AGC) suunnitteluun vastaanotinsovelluksia varten. Opinnäytetyöni ohella kehitän käytännön elektroniikkaosaamistani itsenäisten projektien ja piirisuunnitteluharjoitusten avulla."
   },
-  "nexusPhoto": "assets/portraits/studio.webp"
+  "nexusPhoto": "assets/portraits/studio.webp",
+  "career": {
+    "en": "I am interested in pursuing a career in electronics engineering, particularly in analog and RF hardware design.",
+    "fi": "Haluan työskennellä elektroniikkatekniikan parissa, erityisesti analogia- ja RF-laitteistojen suunnittelussa."
+  }
 }

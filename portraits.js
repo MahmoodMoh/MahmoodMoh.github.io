@@ -6,6 +6,7 @@ function framedPortrait(slot,name){
  const id='picture-'+slot+'-';
  const portraitStyle=design.portrait;
  const natural=portraitStyle==='natural',signal=portraitStyle==='signal';
+ if(signal)return `<span class="face-frame ascii-face"><img class="ascii-fallback" src="assets/ascii-portrait.svg" alt="${name}"><canvas class="ascii-render" width="660" height="660" role="img" aria-label="${name}" hidden></canvas></span>`;
  if(natural)return `<span class="face-frame natural"><img width="864" height="1536" src="${esc(portfolio.photo)}" alt="${name}" fetchpriority="high"></span>`;
 
  // Keep the frame aligned with the photograph at all viewport sizes. The
@@ -60,4 +61,58 @@ function signalTrace(){
   return x+','+Math.round(y);
  }).join(' ');
  return `<g fill="none" stroke="#c1a8ff">${[-2,-1,0,1,2].map(n=>`<polyline transform="translate(0 ${n*30})" stroke-width="${n?2:6}" opacity="${n?.28:.9}" points="${points}"/>`).join('')}</g>`;
+}
+
+/* Convert the actual Nexus portrait into luminance-mapped ASCII glyphs. */
+let asciiPhotoCache;
+function asciiPhoto(){
+ const src=portfolio.nexusPhoto||portfolio.photo;
+ if(asciiPhotoCache?.src===src)return asciiPhotoCache.promise;
+ const promise=new Promise((resolve,reject)=>{
+  const photo=new Image();
+  photo.onload=()=>resolve(photo);
+  photo.onerror=reject;
+  photo.src=src;
+ });
+ asciiPhotoCache={src,promise};
+ return promise;
+}
+function mountAsciiPortraits(root=document){
+ const nodes=[...root.querySelectorAll('.ascii-render')].filter(c=>!c.dataset.pending);
+ if(!nodes.length)return;
+ nodes.forEach(c=>c.dataset.pending='true');
+ asciiPhoto().then(photo=>{
+  const cols=66,rows=44;
+  const sample=document.createElement('canvas');
+  sample.width=cols;sample.height=rows;
+  const s=sample.getContext('2d',{willReadFrequently:true});
+  if(!s)return;
+  s.fillStyle='#000';s.fillRect(0,0,cols,rows);
+  // Match the existing circular portrait's original source-coordinate crop.
+  s.save();s.scale(cols/972,rows/972);s.translate(46,-263);
+  if(typeof Path2D==='function')s.clip(new Path2D(headOutline));
+  s.drawImage(photo,0,0,864,1536);
+  s.restore();
+  const data=s.getImageData(0,0,cols,rows).data;
+  const ramp=' .:-=+*#%@';
+  for(const canvas of nodes){
+   if(!canvas.isConnected)continue;
+   const ctx=canvas.getContext('2d');if(!ctx)continue;
+   const lighting=document.body.dataset.theme;
+   const rgb=lighting==='midnight'?[108,235,255]:lighting==='light'?[180,241,163]:[179,255,194];
+   ctx.fillStyle='#07121b';ctx.fillRect(0,0,660,660);
+   ctx.font='15px ui-monospace, Consolas, monospace';ctx.textAlign='center';ctx.textBaseline='middle';
+   for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
+    const i=4*(y*cols+x);
+    const lum=(.2126*data[i]+.7152*data[i+1]+.0722*data[i+2])/255;
+    const value=Math.pow(Math.min(1,Math.max(0,(lum-.025)*1.3)),.78);
+    const glyph=ramp[Math.min(ramp.length-1,Math.round(value*(ramp.length-1)))];
+    if(glyph===' ')continue;
+    ctx.fillStyle='rgba('+rgb.join(',')+','+(.32+.68*value)+')';
+    ctx.fillText(glyph,(x+.5)*10,(y+.5)*15);
+   }
+   canvas.hidden=false;
+   canvas.previousElementSibling.hidden=true;
+  }
+ }).catch(()=>{/* Keep the existing ASCII SVG as a fallback. */});
 }

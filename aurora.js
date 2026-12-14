@@ -268,7 +268,7 @@ function portrait(slot='about'){
 function aboutPage(){
  return `<div class="about-top"><div class="about-portrait">${portrait()}</div><div><h2 id="modal-heading">${esc(portfolio.name)}</h2><p>${esc(word(portfolio.role))}</p><small>${esc(word(portfolio.subtitle))}</small></div></div>
  <h3 class="story-heading">${esc(word(portfolio.story))}</h3>
- <p>${esc(word(portfolio.about))}</p><p>${esc(word(portfolio.lead))}</p><p>${esc(word(portfolio.bench))}</p>
+ <p>${esc(word(portfolio.about))}</p><p>${esc(word(portfolio.lead))}</p><p>${esc(word(portfolio.bench))}</p>${portfolio.career?`<p>${esc(word(portfolio.career))}</p>`:""}
  <div class="education"><strong>${esc(word(portfolio.education))}</strong><small>${esc(word(portfolio.educationDetails))}</small></div>
  <div class="actions">${btn('detail:agc',tr('Explore my thesis','Tutustu opinnäytetyöhöni'),'primary')}${moreLinks()}${btn('contact',tr('Contact','Yhteys'),'text-link')}${ext(portfolio.cv,translated('Download CV'),'text-link')}</div>`;
 }

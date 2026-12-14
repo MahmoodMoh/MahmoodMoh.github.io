@@ -7,3 +7,7 @@
 .natural img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 4%;filter:brightness(1.4) contrast(1.02) saturate(.86)}
 .natural:after{content:'';position:absolute;inset:0;background:linear-gradient(112deg,#7854cd92,transparent 35%,transparent 68%,#ff93527a),radial-gradient(closest-side,transparent 55%,#a56aff20 85%,#f1bcff56);mix-blend-mode:screen;pointer-events:none}
 .about-portrait:has(.face-frame){padding:0;background:transparent;border:none}
+
+.face-frame.ascii-face{border-radius:50%;overflow:hidden;background:#07121b;box-shadow:0 0 0 1px var(--accent),0 0 24px color-mix(in srgb,var(--accent) 25%,transparent)}
+.ascii-face .ascii-render,.ascii-face .ascii-fallback{width:100%;height:100%;object-fit:contain;display:block}
+.ascii-face [hidden]{display:none!important}

@@ -249,29 +249,28 @@ const toolkit=[
  ]
 ];
 
-const brand=()=>`<a class="brand" href="#home">${icon('wave')}electronics.lab</a>`;
+const brand=()=>`<a class="brand" href="#home">${icon(design?.logo||'wave')}electronics.lab</a>`;
 const moreLinks=()=>btn('domains',translated('Domains'))+btn('toolkit',translated('Toolkit'));
 const profiles=()=>ext(portfolio.github,'GitHub')+ext(portfolio.linkedin,'LinkedIn');
 function header(){
- return `<header class="wrap"><nav>${brand()}<div class="navlinks">${studioLinks()}</div>${language()}${btn('contact',tr('Contact','Yhteys'),'contact')}${btn('menu',icon('menu'),'hamburger',tr('Menu','Valikko'))}</nav></header>`;
+ return `<header class="wrap"><nav>${brand()}<div class="navlinks">${studioLinks()}</div>${appearanceMenu()}${language()}${btn('contact',tr('Contact','Yhteys'),'contact')}${btn('menu',icon('menu'),'hamburger',tr('Menu','Valikko'))}</nav></header>`;
 }
 function footer(){
- const themes=['Aurora','Dark','Light','Midnight'];
  return `<footer class="wrap">
  <div class="foot">${btn('about','© '+esc(portfolio.name))}${profiles()}${btn('contact',tr('Contact','Yhteys'))}</div>
- <div class="foot">${moreLinks()}<label class="theme">${translated('Theme')}<select id="theme" aria-label="${translated('Theme')}">${themes.map(t=>`<option value="${t.toLowerCase()}"${theme===t.toLowerCase()?' selected':''}>${translated(t)}</option>`).join('')}</select></label></div>
+ <div class="foot">${moreLinks()}${appearanceFooter()}</div>
  </footer>`;
 }
-function portrait(){
- const ascii=portfolio.photo.endsWith('ascii-portrait.svg');
+function portrait(slot='about'){
  if(!portfolio.photo)return `<span class="initials">${esc(portfolio.name.split(/\s+/).map(s=>s[0]).join(''))}</span>`;
- return `<img class="${ascii?'ascii-portrait':'full-portrait'}" src="${esc(portfolio.photo)}" alt="${esc(portfolio.name)}" width="600" height="924">`;
+ return framedPortrait(slot,esc(portfolio.name));
 }
 function aboutPage(){
  return `<div class="about-top"><div class="about-portrait">${portrait()}</div><div><h2 id="modal-heading">${esc(portfolio.name)}</h2><p>${esc(word(portfolio.role))}</p><small>${esc(word(portfolio.subtitle))}</small></div></div>
- <p>${esc(word(portfolio.about))}</p><p>${esc(word(portfolio.lead))}</p>
+ <h3 class="story-heading">${esc(word(portfolio.story))}</h3>
+ <p>${esc(word(portfolio.about))}</p><p>${esc(word(portfolio.lead))}</p><p>${esc(word(portfolio.bench))}</p>
  <div class="education"><strong>${esc(word(portfolio.education))}</strong><small>${esc(word(portfolio.educationDetails))}</small></div>
- <div class="actions">${btn('projects',navProjects(),'primary')}${moreLinks()}${btn('contact',tr('Contact','Yhteys'),'text-link')}${ext(portfolio.cv,translated('Download CV'),'text-link')}</div>`;
+ <div class="actions">${btn('detail:agc',tr('Explore my thesis','Tutustu opinnäytetyöhöni'),'primary')}${moreLinks()}${btn('contact',tr('Contact','Yhteys'),'text-link')}${ext(portfolio.cv,translated('Download CV'),'text-link')}</div>`;
 }
 function contactPage(){
  const email=esc(portfolio.email||'');
@@ -301,7 +300,7 @@ function gallery(group){
 }
 function page(kind,arg){
  switch(kind){
- case 'menu':return `<h2 id="modal-heading">${tr('Menu','Valikko')}</h2><div class="menulist">${studioLinks()}${moreLinks()}${btn('contact',tr('Contact','Yhteys'))}</div>`;
+ case 'menu':return `<h2 id="modal-heading">${tr('Menu','Valikko')}</h2><div class="menulist">${studioLinks()}${moreLinks()}${btn('contact',tr('Contact','Yhteys'))}${appearanceFooter()}</div>`;
  case 'projects':return projectBrowser();
  case 'detail':return projectDetail(arg);
  case 'gallery':return gallery(arg);
@@ -382,25 +381,12 @@ function projectDetail(id){
  <details class="overview" ${stack.at(-1)?.opened?'open':''}><summary>${overviewLabel()}${repoIcon('down')}</summary>${overviewText(p)}</details>
  ${albumIds.includes(id)?`<div class="sample-strip">${album(id).slice(0,3).map((x,i)=>photoBtn(x,i,id)).join('')}</div>`:''}
  ${album(id)[0]?.illustration?`<p class="hint">${tr('The AGC images are concept illustrations.','AGC-kuvat ovat havainnekuvia.')}</p>`:''}
- <div class="actions">${albumIds.includes(id)?btn('gallery:'+id,icon('photos')+navAlbum(),'primary'):''}${id==='agc'?signalLink():''}${p.demoUrl?ext(p.demoUrl,tr('Open beta','Avaa beta'),'primary'):''}${repoLink(p,'contact')}${btn('projects',navProjects(),'text-link')}</div>`;
+ <div class="actions">${albumIds.includes(id)?btn('gallery:'+id,icon('photos')+navAlbum(),'primary'):''}${['agc','pt100','ntc'].includes(id)?btn('simulation:'+id,icon('sine')+tr('Try simulation','Kokeile simulaatiota'),'text-link'):''}${p.demoUrl?ext(p.demoUrl,tr('Open beta','Avaa beta'),'primary'):''}${repoLink(p,'contact')}${btn('projects',navProjects(),'text-link')}</div>`;
 }
 function studioLinks(){
- return btn('projects',tr('Projects','Projektit'))+btn('gallery:all',tr('Gallery','Galleria'))+btn('about',tr('About','Minusta'))+ext(portfolio.github,repoIcon('git')+'GitHub','git-nav');
+ return btn('projects',tr('Projects','Projektit'))+btn('gallery:all',tr('Gallery','Galleria'))+btn('about',tr('My story','Tarinani'))+ext(portfolio.github,repoIcon('git')+'GitHub','git-nav');
 }
 
-function studioHero(){
- const [first,...rest]=portfolio.name.split(/\s+/);
- return `<section class="studio-hero">
- <div class="aurora-sky" aria-hidden="true"><img class="art" src="assets/aurora/lake.webp" alt=""><div class="shimmer"></div></div>
- <div class="wrap studio-intro">
- <div class="hero-type">
- <p class="eyebrow">${heroTag()}</p>
- <h1>${esc(first)}<br><span>${esc(rest.join(' '))}</span></h1>
- <p class="focus-line">${tr('Analog circuits, RF receivers and instrumentation.','Analogiset piirit, RF-vastaanottimet ja mittaustekniikka.')}</p>
- </div>
- ${btn('about',`<span class="orbit o1"></span><span class="orbit o2"></span><span class="photo-halo ${portfolio.photo.endsWith('ascii-portrait.svg')?'ascii':'custom'}">${portrait()}</span>`,'studio-profile',tr('About','Tietoja')+' · '+portfolio.name)}
- </div></section>`;
-}
 function studioTitle(p){
  if(p.id==='agc'&&word(p.title).endsWith('(AGC)'))return short('agc');
  if(p.id==='pt100'||p.id==='ntc')return word(p.title).replace('Temperature Sensor','temperature sensor');
@@ -428,7 +414,7 @@ function studioRow(p){
  </div>
  <div class="line-overview" id="overview-${id}" ${open?'':'hidden'}>
  <div class="line-info"><p>${esc(word(p.description))}</p>${overviewText(p)}</div>
- <div class="line-tools"><div class="tags">${p.tags.map(tag=>`<span>${translated(tag)}</span>`).join('')}</div>${id==='agc'?signalLink():''}${p.demoUrl?ext(p.demoUrl,tr('Open beta','Avaa beta'),'text-link'):''}${albumIds.includes(id)?btn('gallery:'+id,icon('photos')+navAlbum(),'text-link'):''}</div></div>
+ <div class="line-tools"><div class="tags">${p.tags.map(tag=>`<span>${translated(tag)}</span>`).join('')}</div>${['agc','pt100','ntc'].includes(id)?btn('simulation:'+id,icon('sine')+tr('Try simulation','Kokeile simulaatiota'),'text-link'):''}${p.demoUrl?ext(p.demoUrl,tr('Open beta','Avaa beta'),'text-link'):''}${albumIds.includes(id)?btn('gallery:'+id,icon('photos')+navAlbum(),'text-link'):''}</div></div>
  </article>`;
 }
 function studioList(){
@@ -440,7 +426,7 @@ function studioList(){
  return shown.map(studioRow).join('')+(!auto&&list.length>3?`<div class="reveal-more">${btn('reveal',`${allShown?tr('Show fewer projects','Näytä vähemmän'):tr('Show all '+list.length+' projects','Näytä kaikki '+list.length+' projektia')}${repoIcon('down')}`,'text-link','',`aria-expanded="${allShown}"`)}</div>`:'');
 }
 function studio(){
- return `<main>${studioHero()}<section class="studio-projects wrap" id="projects">
+ return `<main>${designHero()}${signalLab()}<section class="studio-projects wrap" id="projects">
  <div class="studio-head"><h2>${tr('Projects','Projektit')}</h2>
  ${allChoices('repos',studioFilter)}
  <label class="studio-search">${icon('search')}<input type="search" autocomplete="off" id="project-query" value="${esc(studioSearch)}" placeholder="${tr('Search projects','Hae projekteja')}" aria-label="${tr('Search projects','Hae projekteja')}"></label></div>
@@ -645,6 +631,7 @@ document.addEventListener('click',async e=>{
  if(!button)return;
  const [action,arg,index]=button.dataset.action.split(':');
  switch(action){
+ case 'scene':case 'lighting':pickAppearance(action,arg);break;
  case 'lang':{
   if(lang===arg)return;
   lang=arg;savePref('lang',lang);
@@ -653,6 +640,7 @@ document.addEventListener('click',async e=>{
   document.querySelector(`[data-action="lang:${lang}"]`)?.focus({preventScroll:true});break
  }
  case 'visibility':case 'repos':renderCollection(action,arg);break;
+ case 'simulation':openSimulation(arg);break;
  case 'expand':toggleOverview(arg,button);break;
  case 'reveal':toggleMore();break;
  case 'prev':step(-1);break;
@@ -672,23 +660,18 @@ document.addEventListener('click',async e=>{
  }
 });
 
-// Use the new default for the redesign. Theme choices are still available in the footer.
-const themes=['aurora','dark','light','midnight'];
-let theme=readPref('appearance');
-if(!themes.includes(theme))theme='aurora';
+let theme=initialLighting();
 function applyTheme(){
  document.body.dataset.theme=theme;
  document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.body).getPropertyValue('--bg').trim();
 }
-document.addEventListener('change',e=>{
- if(e.target.id!=='theme'||!themes.includes(e.target.value))return;
- theme=e.target.value;savePref('appearance',theme);applyTheme();
-});
 function render(){
+ labInstance?.dispose();
  document.documentElement.lang=lang;
- document.title=portfolio.name+' · '+tr('Electronics engineering','Elektroniikkatekniikka');
+ document.title=portfolio.name+' · '+design.name;
  applyTheme();
  app.innerHTML=`<div id="top">${header()}${studio()}${footer()}</div>`;
+ mountSignalLab();
 }
 function followHash(){
  if(!portfolio)return;
@@ -706,7 +689,7 @@ window.addEventListener('hashchange',followHash);
 async function boot(){
  try{
   const [profile,projects,labels,paths]=await Promise.all([
-   readJson('profile.json'),readJson('projects.json'),readJson('translations.json').catch(()=>({})),galleryFiles()
+   readJson('profile.json?v=aurora-nexus'),readJson('projects.json'),readJson('translations.json').catch(()=>({})),galleryFiles()
   ]);
   if(!profile.name||!Array.isArray(projects))throw Error('Missing profile or projects');
   const ids=new Set();
@@ -715,7 +698,7 @@ async function boot(){
    ids.add(p.id);return true;
   });
   translations=labels||{};
-  portfolio={...profile,photo:safeUrl(profile.photo),projects:valid.map(p=>({
+  portfolio={...profile,photo:safeUrl(profile.photo),nexusPhoto:safeUrl(profile.nexusPhoto),projects:valid.map(p=>({
    ...p, visibility:p.visibility==='public'?'public':'private',
    image:safeUrl(p.image),url:safeUrl(p.url),demoUrl:safeUrl(p.demoUrl),
    tags:Array.isArray(p.tags)?p.tags:[],fields:Array.isArray(p.fields)?p.fields:[]

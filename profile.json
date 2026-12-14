@@ -1,6 +1,6 @@
 {
   "name": "Mahmood Mohammadi",
-  "photo": "assets/ascii-portrait.svg",
+  "photo": "assets/portraits/color.webp",
   "github": "https://github.com/MahmoodMoh",
   "linkedin": "https://www.linkedin.com/in/mahmoodmohammadi-b350532bb/",
   "email": "mahmoodmohammadi050@gmail.com",
@@ -11,20 +11,20 @@
     "fi": "Muu linkki"
   },
   "role": {
-    "en": "Electronics & Electrical engineering student",
+    "en": "Electronics engineering student",
     "fi": "Elektroniikkatekniikan opiskelija"
   },
   "subtitle": {
-    "en": "Hardware design & development",
-    "fi": "Laitteistosuunnittelu ja -kehitys"
+    "en": "Analog design · RF receivers · Instrumentation",
+    "fi": "Analogiasuunnittelu · RF-vastaanottimet · Mittaustekniikka"
   },
   "lead": {
-    "en": "Designing, simulating, prototyping and testing electronic systems across analog, digital, RF, microwave, embedded hardware and precision instrumentation. Exploring power electronics.",
-    "fi": "Elektroniikkajärjestelmien suunnittelua, simulointia, prototypointia ja testausta: analogi- ja digitaalielektroniikka, RF- ja mikroaaltotekniikka, sulautetut järjestelmät sekä tarkkuusmittaukset. Kiinnostuksen kohteena myös tehoelektroniikka."
+    "en": "That question became my bachelor’s thesis on automatic gain control. I used LTspice to model the feedback loop and KiCad to design a four-layer circuit board.",
+    "fi": "Kysymyksestä syntyi opinnäytetyöni automaattisesta vahvistuksensäädöstä. Mallinsin takaisinkytkentää LTspicessä ja suunnittelin nelikerroksisen piirilevyn KiCadissa."
   },
   "about": {
-    "en": "I am Electrical & Electronics Engineering student at Metropolia University of Applied Sciences. My approach combines circuit theory, simulation, practical hardware development and experimental measurement.",
-    "fi": "Opiskelen elektroniikkatekniikkaa Metropolia Ammattikorkeakoulussa. Yhdistän työskentelyssäni piiriteorian, simuloinnin, käytännön laitteistokehityksen ja kokeelliset mittaukset."
+    "en": "During my summer placement at Metropolia, I sent a radio signal from one antenna to the other, about eight metres away. Watching the received signal, I began to wonder how a receiver could keep its output level steady as the incoming signal changed.",
+    "fi": "Kesäharjoittelussani Metropoliassa lähetin radiosignaalin antennista toiseen noin kahdeksan metrin päähän. Vastaanotettua signaalia seuratessani aloin pohtia, miten vastaanottimen lähtötaso voisi pysyä vakaana tulosignaalin voimakkuuden vaihdellessa."
   },
   "education": {
     "en": "Metropolia University of Applied Sciences",
@@ -33,5 +33,18 @@
   "educationDetails": {
     "en": "Bachelor's studies · Electronics Engineering · Finland",
     "fi": "Insinööriopinnot (AMK) · Elektroniikkatekniikka · Suomi"
-  }
+  },
+  "intro": {
+    "en": "I design circuits that keep a receiver’s output steady and turn small changes in temperature or strain into measurable voltages.",
+    "fi": "Suunnittelen piirejä, jotka pitävät vastaanottimen lähtötason vakaana ja muuntavat pienet lämpötilan tai venymän muutokset mitattaviksi jännitteiksi."
+  },
+  "story": {
+    "en": "It started with two handmade antennas.",
+    "fi": "Kaikki alkoi kahdesta itse tehdystä antennista."
+  },
+  "bench": {
+    "en": "I also design circuits for strain gauges and temperature sensors. For my Pt100 project, I tested the circuit in a climate chamber from 5 to 55 °C and compared the measured voltages with my 0–5 V design target.",
+    "fi": "Suunnittelen myös mittauskytkentöjä venymäliuskoille ja lämpötila-antureille. Pt100-projektissani testasin kytkentää olosuhdekaapissa 5–55 °C:n lämpötila-alueella ja vertasin mittaamiani jännitteitä tavoiteltuun 0–5 V:n lähtöalueeseen."
+  },
+  "nexusPhoto": "assets/portraits/studio.webp"
 }
